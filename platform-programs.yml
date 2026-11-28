@@ -1027,6 +1027,11 @@ companies:
   contact: https://immunefi.com/bug-bounty/aspida/
   rewards:
   - '*bounty'
+- company: Aspira VDP
+  url: https://www.intigriti.com/programs/aspira/aspiravdp/detail
+  handle: aspiravdp
+  contact: https://www.intigriti.com/programs/aspira/aspiravdp/detail
+  rewards: []
 - company: Assa Abloy Americas
   url: http://www.assaabloy.com
   handle: assa_abloy_americas
@@ -5506,6 +5511,11 @@ companies:
   url: https://ea-foundation.org/security-policy/
   contact: mailto:security@ea-foundation.org
   rewards: []
+- company: GCash Vulnerability Disclosure
+  url: https://gcash.com/
+  handle: gcash_vdp
+  contact: https://hackerone.com/gcash_vdp
+  rewards: []
 - company: gchq.gov.uk
   url: https://www.ncsc.gov.uk/information/vulnerability-reporting
   contact: https://www.ncsc.gov.uk/vulnerability-reporting
@@ -9402,6 +9412,12 @@ companies:
   url: https://hackerone.com/nori_e1xxl?view_policy=true
   contact: mailto:security@nori.com
   rewards: []
+- company: Northern.tech
+  url: https://northern.tech
+  handle: northerntechhq
+  contact: https://hackerone.com/northerntechhq
+  rewards:
+  - '*bounty'
 - company: Northwestern Mutual
   url: https://www.northwesternmutual.com/responsible-disclosure-policy/
   contact: mailto:security@northwesternmutual.com
