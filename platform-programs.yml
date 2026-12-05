@@ -3200,6 +3200,12 @@ companies:
   contact: https://hackerone.com/cornershop
   rewards:
   - '*bounty'
+- company: Corporate Tools
+  url: http://corporatetools.com
+  handle: corporatetools
+  contact: https://hackerone.com/corporatetools
+  rewards:
+  - '*bounty'
 - company: Cosmos
   url: https://cosmoslabs.io
   handle: cosmos
@@ -7398,6 +7404,11 @@ companies:
   contact: https://immunefi.com/bug-bounty/kiln-on-chain-v1/
   rewards:
   - '*bounty'
+- company: KiloCode Vulnerability Disclosure Program
+  url: https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail
+  handle: kilocodevulnerabilitydisclosureprogram
+  contact: https://www.intigriti.com/programs/anacondainc/kilocodevulnerabilitydisclosureprogram/detail
+  rewards: []
 - company: Kinde
   url: https://kinde.com/docs/important-information/vulnerability-disclosure-policy/
   contact: mailto:security@kinde.com
