@@ -9753,6 +9753,7 @@ companies:
   - '*bounty'
 - company: Omise
   url: https://hackerone.com/omise
+  handle: omise
   contact: https://hackerone.com/omise
   rewards:
   - '*bounty'
@@ -12797,6 +12798,13 @@ companies:
   contact: https://bugcrowd.com/engagements/spacex
   rewards:
   - '*bounty'
+- company: SpaceXSI
+  url: https://spacexsi.com
+  handle: spacexsi
+  contact: https://hackerone.com/spacexsi
+  rewards:
+  - '*bounty'
+  - '*swag'
 - company: Spark
   url: https://immunefi.com/bug-bounty/sparklend/
   contact: https://immunefi.com/bug-bounty/sparklend/
@@ -13680,6 +13688,11 @@ companies:
   contact: https://www.standard.com/individual/report-vulnerability
   rewards:
   - '*recognition'
+- company: The Telegraph VDP
+  url: https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail
+  handle: thetelegraphvdp
+  contact: https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail
+  rewards: []
 - company: The Things Network
   url: https://www.thethingsnetwork.org/responsible-disclosure
   contact: mailto:johan@thethingsnetwork.org
