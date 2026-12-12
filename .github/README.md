@@ -1592,6 +1592,7 @@
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Spacelift.io - Bug Bounty Program](https://yeswehack.com/programs/spacelift-io-bug-bounty-program) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SpaceX](https://bugcrowd.com/spacex) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SpaceX/Starlink](https://bugcrowd.com/engagements/spacex) 💰
+- <img src='https://icon.horse/icon/spacexsi.com' width='16'/> [SpaceXSI](https://spacexsi.com) 💰 🎁
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Spark](https://immunefi.com/bug-bounty/sparklend/) 💰
 - <img src='https://icon.horse/icon/support.sphero.com' width='16'/> [Sphero](https://support.sphero.com/article/5drs94lhk5-vulnerability-disclosure-program) 💰 🎁
 - <img src='https://icon.horse/icon/www.splendiddata.com' width='16'/> [Splendid Data](https://www.splendiddata.com/responsible-disclosure-policy/) 💰
