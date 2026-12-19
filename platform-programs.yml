@@ -2249,6 +2249,11 @@ companies:
   contact: https://www.canva.com/security/bug-bounty/
   rewards:
   - '*bounty'
+- company: Capable for Confluence Managed Bug Bounty Engagement
+  url: https://bugcrowd.com/engagements/capableforconfluence-market
+  contact: https://bugcrowd.com/engagements/capableforconfluence-market
+  rewards:
+  - '*bounty'
 - company: Capital One
   url: https://www.capitalone.com/digital/responsible-disclosure/
   handle: capital-one
@@ -9144,6 +9149,11 @@ companies:
   contact: https://bugcrowd.com/engagements/nemetschek
   rewards:
   - '*bounty'
+- company: Nemetschek Bulgaria
+  url: https://bugcrowd.com/engagements/nemetschek
+  contact: https://bugcrowd.com/engagements/nemetschek
+  rewards:
+  - '*bounty'
 - company: NEOGOV Public Assets
   url: https://bugcrowd.com/engagements/neohrms
   contact: https://bugcrowd.com/engagements/neohrms
@@ -10321,6 +10331,11 @@ companies:
   contact: https://hackerone.com/parrot_sec
   rewards:
   - '*recognition'
+- company: Partena Professional VDP
+  url: https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail
+  handle: partenaprofessionalvdp
+  contact: https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail
+  rewards: []
 - company: Particle
   url: https://www.particle.io/legal/responsible-disclosure/
   contact: mailto:security@particle.io
@@ -11919,6 +11934,12 @@ companies:
 - company: Salt Mobile SA - Bug Bounty Program
   url: https://yeswehack.com/programs/salt-mobile-sa-bug-bounty-program
   contact: https://yeswehack.com/programs/salt-mobile-sa-bug-bounty-program
+  rewards:
+  - '*bounty'
+- company: Salto Home Solutions
+  url: https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail
+  handle: saltohomesolutions
+  contact: https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail
   rewards:
   - '*bounty'
 - company: Salto Vulnerability Disclosure
