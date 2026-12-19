@@ -299,6 +299,7 @@
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Caffeine](https://bugcrowd.com/caffeine) 💰
 - <img src='https://icon.horse/icon/www.campaignmonitor.com' width='16'/> [Campaign Monitor](https://www.campaignmonitor.com/trust/report-a-vulnerability/) 💰
 - <img src='https://icon.horse/icon/www.canva.com' width='16'/> [Canva](https://www.canva.com/security/bug-bounty/) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Capable for Confluence Managed Bug Bount...](https://bugcrowd.com/engagements/capableforconfluence-market) 💰
 - <img src='https://icon.horse/icon/www.capitalone.com' width='16'/> [Capital One](https://www.capitalone.com/digital/responsible-disclosure/) 💰
 - <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Capital.com](https://www.intigriti.com/programs/capitalcom/capitalcom/detail) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Cappsule Sarl - Marketplace Bug Bounty P...](https://bugcrowd.com/engagements/cappsule-sarl) 💰
@@ -1136,6 +1137,7 @@
 - <img src='https://icon.horse/icon/hackerone.com' width='16'/> [NCSC UK](https://hackerone.com/ncsc_uk) 🏅
 - <img src='https://icon.horse/icon/www.ncsc.nl' width='16'/> [NCSC-NL](https://www.ncsc.nl/security) 💰 🎁
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Nemetschek](https://bugcrowd.com/engagements/nemetschek) 💰
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Nemetschek Bulgaria](https://bugcrowd.com/engagements/nemetschek) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [NEOGOV Public Assets](https://bugcrowd.com/engagements/neohrms) 💰
 - <img src='https://icon.horse/icon/neon.tech' width='16'/> [Neon](http://neon.tech) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Neophotonics](https://bugcrowd.com/neophotonics) 💰 🏅
@@ -1483,6 +1485,7 @@
 - <img src='https://icon.horse/icon/www.sailthru.com' width='16'/> [Sailthru](https://www.sailthru.com/trust/report-a-vulnerability/) 💰
 - <img src='https://icon.horse/icon/trust.salesforce.com' width='16'/> [Salesforce](https://trust.salesforce.com/en/security/responsible-disclosure-policy/) 🏅
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Salt Mobile SA - Bug Bounty Program](https://yeswehack.com/programs/salt-mobile-sa-bug-bounty-program) 💰
+- <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Salto Home Solutions](https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail) 💰
 - <img src='https://icon.horse/icon/security.samsungmobile.com' width='16'/> [Samsung Mobile](https://security.samsungmobile.com/securityReporting.smsb) 💰
 - <img src='https://icon.horse/icon/samsungtvbounty.com' width='16'/> [Samsung SmartTV](https://samsungtvbounty.com/ReportBug.aspx) 💰
 - <img src='https://icon.horse/icon/yeswehack.com' width='16'/> [Santé Publique France Bug Bounty Program](https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program) 💰
