@@ -1555,6 +1555,7 @@
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [SkateFi](https://immunefi.com/bug-bounty/skatefi/) 💰
 - <img src='https://icon.horse/icon/www.sketch.com' width='16'/> [Sketch App](https://www.sketch.com/security/disclosure/) 🎁
 - <img src='https://icon.horse/icon/skilledhub.com' width='16'/> [SkilledHub](https://skilledhub.com/responsible-disclosure-policy) 🏅
+- <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [SKIN.CLUB](https://bugcrowd.com/engagements/skinclub-public) 💰
 - <img src='https://icon.horse/icon/www.intigriti.com' width='16'/> [Skoda Auto Bug Bounty Program](https://www.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail) 💰
 - <img src='https://icon.horse/icon/bugcrowd.com' width='16'/> [Skroutz Public Managed Bug Bounty](https://bugcrowd.com/engagements/skroutz) 💰
 - <img src='https://icon.horse/icon/immunefi.com' width='16'/> [Sky](https://immunefi.com/bug-bounty/sky/) 💰
