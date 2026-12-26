@@ -2173,6 +2173,11 @@ companies:
   contact: https://immunefi.com/bug-bounty/burrow/
   rewards:
   - '*bounty'
+- company: Business Insider
+  url: https://www.intigriti.com/programs/axelspringerse/insiderinc/detail
+  handle: insiderinc
+  contact: https://www.intigriti.com/programs/axelspringerse/insiderinc/detail
+  rewards: []
 - company: Buttonwood
   url: https://immunefi.com/bug-bounty/buttonwood/
   contact: https://immunefi.com/bug-bounty/buttonwood/
@@ -12515,6 +12520,11 @@ companies:
   contact: mailto:security@skipr.co.
   rewards:
   - '*recognition'
+- company: SKIN.CLUB
+  url: https://bugcrowd.com/engagements/skinclub-public
+  contact: https://bugcrowd.com/engagements/skinclub-public
+  rewards:
+  - '*bounty'
 - company: Skipr
   url: https://www.skipr.co/resources/responsible-disclosure#Fame
   contact: mailto:admin@skilledhub.com
